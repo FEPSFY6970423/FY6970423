@@ -80,6 +80,7 @@
 <pre id="Abstract_InText">
 	This article explains how mechanical gyroscopes work and maintain a consistent orientation. As well as how they can
 	be use in aeroplanes to determine their roll, yaw and pitch.
+	
 </pre>
 </p>
 
@@ -95,7 +96,7 @@
 
 	<img src="Gyro_String.png" alt="Gyro_String" width="540" height="290">
 
-	Structure//
+	Structure //
 
 	A mechanical gyroscope consists of four main parts. The gyroscopes frame, the gimbal (which has 2-3 parts), the rotor and the spin
 	axis.  
@@ -118,7 +119,7 @@
 
  
 
-	Applications>
+	Applications //
 
 	Mechanical gyroscopes have many applications. Such as, gyrocompasses which locate the direction of true north of the Earth's rotation [3],
 	spacecrafts when using their navigation systems [4] and in aeronautic flight instruments. 
@@ -128,6 +129,7 @@
 	axis, and the yaw is the rotation around the vertical axis [5]. 
 
 	<img src="Axis_Plane.png" alt="Plane_Axis" width="426" height="321">
+	
 </pre>
 </p>
 
@@ -135,7 +137,35 @@
 <h3 id="Analysis and discussion"><b>Analysis and discussion</b></h3> <!Title of paragraph>
 <p class"ex1">
 <pre id="Analysis_InText">
-	Analysis and discussion			<!Text for paragraph>
+	Equation //
+
+	A mechanical gyroscope works by having a part of it called the rotor spin at linear velocity (v) allowing for the rotor (of radius = r) to rotate at
+	angular velocity (ω). The angular velocity is how quick an object completes a full rotation around at point [7]. This can be displayed by the equation
+	‘&omega; = &Delta;&theta; / &Delta;t = 2&pi; / t’ (where Δθ is the change in angle and Δt is the change in time and 2π rads = 360°) By working out the angular velocity the linear velocity
+	of the rotor can be worked out with the equation 'v = rω', the linear velocity acts at the rim of the rotor [7]. From the linear velocity we can work out
+	the centripetal acceleration of the motor at the rim, this acts towards the centre of the motor and the linear velocity is always perpendicular to the
+	centripetal acceleration [8]. We can work out the value for the centripetal acceleration (a) from the linear velocity or angular velocity ‘a = v<sup>2</sup> / r = &omega;<sup>2</sup>r’.
+	As we know the centripetal acceleration always acts towards the centre of the rotor, we can use the equation 'F = ma' (where m is the mass of the system)
+	to determine the centripetal force of the system and determine the direction of the force. As the centripetal acceleration acts towards the centre of the
+	rotor, we know that the centripetal force must act towards the centre too [9]. From the previous equation we can determine that ‘F = ma = mv<sup>2</sup> / r = m&omega;<sup>2</sup>r’. From this
+	we can determine how much centripetal force and angular velocity it take to keep a mechanical gyroscope in its fixed orientation. 
+
+ 
+
+	Navigation //
+
+	If the mechanical gyroscope is attached to a plane where the gyroscopic frame forms a straight line from the pilot's view, then the gyroscopes frame
+	(outer gimbal) can be used to measure the yaw of the aeroplane. This can be done by finding the difference in the angle from the initial position of
+	the gyroscopes frame and the change from the new position of the frame. This is used to determine how far the plane turned during its travels [10]. 
+
+	The second most inner gimbal of the mechanical gyroscope is used to determine the roll. This gimbal initially sits perpendicular to the gyroscopes frame.
+	Knowing this we can find out the roll of the plane by finding the difference in angle from the connected pivot from the inner and second inner most gimbal
+	and the base of the mounted gyroscope frame then subtracting 90° from the difference then using the positive or negative sign to determine which way the plane
+	needs to turn to be completely horizontal again [10]. 
+
+	Lastly, the inner most gimbal is used the determine the pitch. To do this you do the same method as the second inner most gimbal but find the difference in the
+	angle between the inner and second most inner gimbal [10]. 
+	
 </pre>
 </p>
 
